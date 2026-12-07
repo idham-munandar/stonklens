@@ -10,12 +10,12 @@ writes an audit memo.
 ## Run it (one command)
 
 ```bash
-cd app && python3 -m http.server 8000
+python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>. No build step, no dependencies, no wallet.
 
-(Any static file server works: `npx serve app`, etc. Opening `index.html`
+(Any static file server works: `npx serve .`, etc. Opening `index.html`
 directly also works; the live Base check needs http(s) in some browsers.)
 
 ## What it does
